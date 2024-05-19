@@ -8,9 +8,12 @@ Welcome to the **NimGameAI** repository! This project is an implementation of th
 - IDE with JavaFX support (e.g., IntelliJ IDEA, Eclipse)
 
 ## Installation
-1. Open the project in your IDE.
-2. Ensure that the JavaFX library is properly configured in your project settings.
-3. Build and run the project.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ShahdKhader/NimGameAI.git
+2. Open the project in your IDE.
+3. Ensure that the JavaFX library is properly configured in your project settings.
+4. Build and run the project.
 
 # Game Versions
 ## Donut Version
